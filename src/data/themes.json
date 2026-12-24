@@ -1,0 +1,39 @@
+[
+  { "slug": "address", "name": "Address", "status": "coming-soon" },
+  { "slug": "biodiversity-ecosystems", "name": "Biodiversity and Ecosystems", "status": "coming-soon" },
+  { "slug": "cadastre", "name": "Cadastre", "status": "coming-soon" },
+  { "slug": "climate-weather", "name": "Climate and Weather", "status": "coming-soon" },
+  { "slug": "cultural-resources", "name": "Cultural Resources", "status": "coming-soon" },
+  {
+    "slug": "elevation",
+    "name": "Elevation",
+    "status": "live",
+    "url": "https://ngda-elevation-geoplatform.hub.arcgis.com/"
+  },
+  { "slug": "geodetic-control", "name": "Geodetic Control", "status": "coming-soon" },
+  { "slug": "geology", "name": "Geology", "status": "coming-soon" },
+  {
+    "slug": "governmental-units",
+    "name": "Governmental Units, and Administrative and Statistical Boundaries",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "imagery",
+    "name": "Imagery",
+    "status": "live",
+    "url": "https://ngda-imagery-theme-geoplatform.hub.arcgis.com/"
+  },
+  { "slug": "international-boundaries", "name": "International Boundaries", "status": "coming-soon" },
+  { "slug": "land-use-land-cover", "name": "Land Use – Land Cover", "status": "coming-soon" },
+  { "slug": "real-property", "name": "Real Property", "status": "coming-soon" },
+  { "slug": "soils", "name": "Soils", "status": "live", "url": "https://ngda-soils-geoplatform.hub.arcgis.com/" },
+  {
+    "slug": "transportation",
+    "name": "Transportation",
+    "status": "live",
+    "url": "https://ngda-transportation-geoplatform.hub.arcgis.com/"
+  },
+  { "slug": "utilities", "name": "Utilities", "status": "coming-soon" },
+  { "slug": "water-inland", "name": "Water – Inland", "status": "coming-soon" },
+  { "slug": "water-oceans-coasts", "name": "Water – Oceans and Coasts", "status": "coming-soon" }
+]

@@ -1,0 +1,25 @@
+/* public sans v2.001 (SIL OFL 1.1, see OFL.txt) from https://github.com/uswds/public-sans/releases */
+/* urls are relative so the hub theme can @import this file from github pages */
+@font-face {
+  font-family: 'Public Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./PublicSans-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Public Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./PublicSans-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Public Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./PublicSans-Bold.woff2') format('woff2');
+}

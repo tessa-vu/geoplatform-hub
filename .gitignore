@@ -1,0 +1,23 @@
+# Ignore everything by default
+/*
+
+# Allow only what the visuals repo needs
+!/.gitignore
+!/README.md
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/.prettierrc.json
+!/svelte.config.js
+!/vite.config.ts
+!/.github/
+!/src/
+!/public/
+!/scripts/
+
+# Never commit, even inside allowed folders
+node_modules/
+dist/
+.env*
+**/*.secret.*
+**/_private/

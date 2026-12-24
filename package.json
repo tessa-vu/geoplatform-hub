@@ -1,0 +1,27 @@
+{
+  "name": "geoplatform-hub",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "verify": "node scripts/verify.ts",
+    "format": "prettier --write src scripts public/fonts/fonts.css .github README.md package.json tsconfig.json .prettierrc.json svelte.config.js vite.config.ts",
+    "format:check": "prettier --check src scripts public/fonts/fonts.css .github README.md package.json tsconfig.json .prettierrc.json svelte.config.js vite.config.ts"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "@types/node": "24.19.5",
+    "prettier": "3.10.3",
+    "prettier-plugin-svelte": "4.2.0",
+    "svelte": "5.63.0",
+    "svelte-check": "4.8.2",
+    "typescript": "6.0.3",
+    "vite": "8.4.5"
+  }
+}
