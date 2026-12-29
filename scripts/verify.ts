@@ -38,6 +38,9 @@ for (const theme of themes) {
     errors.push(`themes.json: "${theme.slug}" has status "${theme.status}"; use "live" or "coming-soon"`);
   }
   if (theme.status === 'live' && !theme.url) errors.push(`themes.json: Live theme "${theme.slug}" has no url`);
+  if (!existsSync(join('public', 'svg', `${theme.slug}.svg`))) {
+    errors.push(`public/svg: no background drawing for "${theme.slug}"`);
+  }
 }
 
 const visuals = existsSync('dist')
@@ -57,6 +60,9 @@ for (const visual of visuals) {
   const kb = (bytes / 1024).toFixed(1);
   console.log(`${visual}: ${kb} KB gzipped`);
   if (bytes > budget) errors.push(`${visual}: ${kb} KB gzipped exceeds the ${budget / 1024} KB budget`);
+  if (!existsSync(join('public', 'fallbacks', `${visual}.png`))) {
+    errors.push(`${visual}: no Fallback at public/fallbacks/${visual}.png; run \`npm run fallbacks\``);
+  }
 }
 
 if (errors.length > 0) {

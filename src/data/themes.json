@@ -8,7 +8,7 @@
     "slug": "elevation",
     "name": "Elevation",
     "status": "live",
-    "url": "https://ngda-elevation-geoplatform.hub.arcgis.com/"
+    "url": "https://esrifederal.hub.arcgis.com/pages/elevation-page"
   },
   { "slug": "geodetic-control", "name": "Geodetic Control", "status": "coming-soon" },
   { "slug": "geology", "name": "Geology", "status": "coming-soon" },
@@ -21,17 +21,17 @@
     "slug": "imagery",
     "name": "Imagery",
     "status": "live",
-    "url": "https://ngda-imagery-theme-geoplatform.hub.arcgis.com/"
+    "url": "https://esrifederal.hub.arcgis.com/pages/imagery-page"
   },
   { "slug": "international-boundaries", "name": "International Boundaries", "status": "coming-soon" },
   { "slug": "land-use-land-cover", "name": "Land Use – Land Cover", "status": "coming-soon" },
   { "slug": "real-property", "name": "Real Property", "status": "coming-soon" },
-  { "slug": "soils", "name": "Soils", "status": "live", "url": "https://ngda-soils-geoplatform.hub.arcgis.com/" },
+  { "slug": "soils", "name": "Soils", "status": "live", "url": "https://esrifederal.hub.arcgis.com/pages/soils-page" },
   {
     "slug": "transportation",
     "name": "Transportation",
     "status": "live",
-    "url": "https://ngda-transportation-geoplatform.hub.arcgis.com/"
+    "url": "https://esrifederal.hub.arcgis.com/pages/transportation-page"
   },
   { "slug": "utilities", "name": "Utilities", "status": "coming-soon" },
   { "slug": "water-inland", "name": "Water – Inland", "status": "coming-soon" },
