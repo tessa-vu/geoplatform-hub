@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#005ea2"/>
+  <g transform="translate(14 14) scale(0.72)" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 10H55V45H5ZM60 10H95V60H60ZM5 50H40V95H5ZM45 50H55V95H45ZM60 65H95V95H60ZM5 17H55M5 24H55M5 31H55M5 38H55M60 20L70 10M60 30L80 10M60 40L90 10M60 50L95 15M60 60L95 25M70 60L95 35M80 60L95 45M12 50V95M19 50V95M26 50V95M33 50V95"/>
+  <circle cx="68" cy="72" r="3" fill="#fff" stroke="none"/>
+  <circle cx="78" cy="74" r="3" fill="#fff" stroke="none"/>
+  <circle cx="88" cy="71" r="3" fill="#fff" stroke="none"/>
+  <circle cx="72" cy="84" r="3" fill="#fff" stroke="none"/>
+  <circle cx="84" cy="86" r="3" fill="#fff" stroke="none"/>
+  <circle cx="66" cy="90" r="3" fill="#fff" stroke="none"/>
+  </g>
+</svg>
