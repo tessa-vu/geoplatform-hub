@@ -19,12 +19,32 @@ const browser = await chromium.launch();
 // Reduced motion keeps entry animations from landing mid-frame
 const page = await browser.newPage({ viewport: { width: 1200, height: 200 }, reducedMotion: 'reduce' });
 for (const visual of visuals) {
+  // Scene sizes to viewport height and draws after networkidle (lazy SDK, 3DEP retries),
+  // so it gets a card-like height, waits for 3dep layer, and cropped to body
+  const scene = visual === 'elevation-3d';
+  await page.setViewportSize({ width: 1200, height: scene ? 700 : 200 });
   await page.goto(`${base}${visual}/`, { waitUntil: 'networkidle' });
+  if (scene) {
+    await page.waitForFunction(
+      () => {
+        const el = document.querySelector('arcgis-scene');
+        return document.querySelector('.note') || (el?.ready && !el.updating && el.map?.layers.length === 1);
+      },
+      null,
+      { timeout: 120_000, polling: 500 },
+    );
+    if (await page.locator('.note').count()) {
+      throw new Error(
+        'fallbacks: the USGS 3DEP service did not respond, so elevation-3d.png would lack it; rerun later',
+      );
+    }
+  }
   await page.evaluate(async () => {
     await document.fonts.ready;
   });
   const file = join('public', 'fallbacks', `${visual}.png`);
-  await page.screenshot({ path: file, fullPage: true });
+  if (scene) await page.locator('body').screenshot({ path: file });
+  else await page.screenshot({ path: file, fullPage: true });
   console.log(`wrote ${file}`);
 }
 await browser.close();

@@ -14,9 +14,14 @@ export default defineConfig({
   build: {
     outDir: fileURLToPath(new URL('./dist/', import.meta.url)),
     emptyOutDir: true,
+    // Calcite (arcgis sdk) colors use light-dark(); lowering it for older targets leaves its polyfill
+    // Variables undefined, so map controls lose their backgrounds and focus rings
+    cssTarget: ['chrome123', 'edge123', 'firefox120', 'safari17.5'],
     rolldownOptions: {
       input: {
         'theme-explorer': `${src}theme-explorer/index.html`,
+        'portfolio-flow': `${src}portfolio-flow/index.html`,
+        'elevation-3d': `${src}elevation-3d/index.html`,
       },
     },
   },

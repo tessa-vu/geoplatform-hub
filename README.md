@@ -5,6 +5,7 @@ Custom Visuals for the GeoPlatform NGDA Portfolio prototype, built as small stat
 | Visual                                                   | URL path                           | Status |
 | -------------------------------------------------------- | ---------------------------------- | ------ |
 | Theme Explorer: All 18 NGDA Themes, Live themes link out | `/geoplatform-hub/theme-explorer/` | v1     |
+| Elevation 3D: USGS 3DEP elevation over Mount Rainier     | `/geoplatform-hub/elevation-3d/`   | v1     |
 
 Everything in `dist/` is published to a public GitHub Pages site, so the Visuals use only public data and URLs.
 
@@ -17,7 +18,7 @@ npm ci
 npm run dev            # http://localhost:5173/geoplatform-hub/theme-explorer/
 npm run check          # svelte-check, strict TypeScript
 npm run build          # dist/<visual>/index.html
-npm run verify         # Theme data rules, the ~250 KB gzipped budget, and a Fallback PNG per Visual (run after build)
+npm run verify         # Theme data rules, the ~250 KB gzipped budget (lazy-loaded ArcGIS SDK is excluded), and a Fallback PNG per Visual (run after build)
 npm run fallbacks      # Build, then screenshot every Visual at 1200 px into public/fallbacks/<visual>.png
 npm run format:check   # prettier
 npm run preview        # Serve dist/ at http://localhost:4173/geoplatform-hub/theme-explorer/
