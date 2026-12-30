@@ -26,7 +26,12 @@
   { "slug": "international-boundaries", "name": "International Boundaries", "status": "coming-soon" },
   { "slug": "land-use-land-cover", "name": "Land Use – Land Cover", "status": "coming-soon" },
   { "slug": "real-property", "name": "Real Property", "status": "coming-soon" },
-  { "slug": "soils", "name": "Soils", "status": "live", "url": "https://ngda-portfolio-esrifederal.hub.arcgis.com/pages/soils-page" },
+  {
+    "slug": "soils",
+    "name": "Soils",
+    "status": "live",
+    "url": "https://ngda-portfolio-esrifederal.hub.arcgis.com/pages/soils-page"
+  },
   {
     "slug": "transportation",
     "name": "Transportation",
