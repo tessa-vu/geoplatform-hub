@@ -20,7 +20,6 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         'theme-explorer': `${src}theme-explorer/index.html`,
-        'portfolio-flow': `${src}portfolio-flow/index.html`,
         'elevation-3d': `${src}elevation-3d/index.html`,
       },
     },
