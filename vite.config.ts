@@ -21,6 +21,7 @@ export default defineConfig({
       input: {
         'theme-explorer': `${src}theme-explorer/index.html`,
         'elevation-3d': `${src}elevation-3d/index.html`,
+        'layer-animation': `${src}layer-animation/index.html`,
       },
     },
   },

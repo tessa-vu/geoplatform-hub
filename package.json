@@ -17,7 +17,9 @@
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "@types/d3-geo": "3.1.1",
     "@types/node": "24.19.5",
+    "@types/topojson-client": "3.1.5",
     "playwright": "1.66.1",
     "prettier": "3.10.3",
     "prettier-plugin-svelte": "4.2.0",
@@ -29,6 +31,9 @@
   "dependencies": {
     "@arcgis/core": "5.2.13",
     "@arcgis/map-components": "5.2.13",
-    "@esri/calcite-components": "5.2.2"
+    "@esri/calcite-components": "5.2.2",
+    "d3-geo": "3.1.2",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
   }
 }
