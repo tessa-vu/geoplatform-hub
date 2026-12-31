@@ -2,11 +2,11 @@
 
 Custom Visuals for the GeoPlatform NGDA Portfolio prototype, built as small static apps and embedded in an ArcGIS Hub Premium site through Iframe cards.
 
-| Visual                                                                       | URL path                                     | Status |
-| ---------------------------------------------------------------------------- | -------------------------------------------- | ------ |
-| Theme Explorer: All 18 NGDA Themes, Live themes link out                     | `/geoplatform-hub/theme-explorer/`           | v1     |
-| Elevation 3D: USGS 3DEP elevation over Mount Rainier                         | `/geoplatform-hub/elevation-3d/`             | v1     |
-| Layer Animation: Remote sensing layers explode into a stack                  | `/geoplatform-hub/layer-animation/`          | v1     |
+| Visual                                                      | URL path                            | Status |
+| ----------------------------------------------------------- | ----------------------------------- | ------ |
+| Theme Explorer: All 18 NGDA Themes, Live themes link out    | `/geoplatform-hub/theme-explorer/`  | v1     |
+| Elevation 3D: USGS 3DEP elevation over Mount Rainier        | `/geoplatform-hub/elevation-3d/`    | v1     |
+| Layer Animation: Remote sensing layers explode into a stack | `/geoplatform-hub/layer-animation/` | v1     |
 
 Everything in `dist/` is published to a public GitHub Pages site, so the Visuals use only public data and URLs.
 
